@@ -1,0 +1,22 @@
+[
+  {"codigo": 1, "nombre": "Pedro", "apellido": "López", "sexo": "Masculino", "estado_civil": "Soltero"},
+  {"codigo": 2, "nombre": "María", "apellido": "García", "sexo": "Femenino", "estado_civil": "Casada"},
+  {"codigo": 3, "nombre": "Juan", "apellido": "Martínez", "sexo": "Masculino", "estado_civil": "Casado"},
+  {"codigo": 4, "nombre": "Ana", "apellido": "Rodríguez", "sexo": "Femenino", "estado_civil": "Soltera"},
+  {"codigo": 5, "nombre": "Carlos", "apellido": "Hernández", "sexo": "Masculino", "estado_civil": "Divorciado"},
+  {"codigo": 6, "nombre": "Laura", "apellido": "Gómez", "sexo": "Femenino", "estado_civil": "Viuda"},
+  {"codigo": 7, "nombre": "Luis", "apellido": "Díaz", "sexo": "Masculino", "estado_civil": "Soltero"},
+  {"codigo": 8, "nombre": "Sofía", "apellido": "Torres", "sexo": "Femenino", "estado_civil": "Casada"},
+  {"codigo": 9, "nombre": "Jorge", "apellido": "Sánchez", "sexo": "Masculino", "estado_civil": "Casado"},
+  {"codigo": 10, "nombre": "Carmen", "apellido": "Flores", "sexo": "Femenino", "estado_civil": "Soltera"},
+  {"codigo": 11, "nombre": "Roberto", "apellido": "Vargas", "sexo": "Masculino", "estado_civil": "Divorciado"},
+  {"codigo": 12, "nombre": "Patricia", "apellido": "Morales", "sexo": "Femenino", "estado_civil": "Casada"},
+  {"codigo": 13, "nombre": "Miguel", "apellido": "Castro", "sexo": "Masculino", "estado_civil": "Soltero"},
+  {"codigo": 14, "nombre": "Isabel", "apellido": "Reyes", "sexo": "Femenino", "estado_civil": "Viuda"},
+  {"codigo": 15, "nombre": "Fernando", "apellido": "Jiménez", "sexo": "Masculino", "estado_civil": "Casado"},
+  {"codigo": 16, "nombre": "Gabriela", "apellido": "Ortiz", "sexo": "Femenino", "estado_civil": "Soltera"},
+  {"codigo": 17, "nombre": "Andrés", "apellido": "Mendoza", "sexo": "Masculino", "estado_civil": "Casado"},
+  {"codigo": 18, "nombre": "Valeria", "apellido": "Ruiz", "sexo": "Femenino", "estado_civil": "Divorciada"},
+  {"codigo": 19, "nombre": "Eduardo", "apellido": "Romero", "sexo": "Masculino", "estado_civil": "Soltero"},
+  {"codigo": 20, "nombre": "Natalia", "apellido": "Cruz", "sexo": "Femenino", "estado_civil": "Casada"}
+]
